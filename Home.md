@@ -1,5 +1,7 @@
 Welcome to the Condor wiki!
 
+* [[Background to Condor]]
+
 # Locations
 
 * [[Tarrant]]
