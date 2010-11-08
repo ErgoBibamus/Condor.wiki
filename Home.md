@@ -2,6 +2,8 @@ Welcome to the Condor wiki!
 
 * [[Background to Condor]]
 
+* [[Somatic Spellcasting Forms]]
+
 # Locations
 
 * [[Tarrant]]
