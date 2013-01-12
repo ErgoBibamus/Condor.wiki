@@ -28,40 +28,40 @@ h) Transmutation - hands are crossed in from of user at the wrist, palms facing 
 
 3) Anima Seal
 
-a) Fire
+a) Fire - hands are places fingers to fingers to create an "O" shape with the thumbs forming the top and the other fingers forming the bottom.
 
-b) Lightning
+b) Lightning - middle and ring fingers of both hands are bent while pointer and end fingers remain straight. Hands are push together so that the bent fingers touch between the second and third joints.
 
-c) Cold
+c) Cold - left hand is cupped to make a vertical "C" shape while the right is straightened and placed fingers pointing toward the left palm.
 
-d) Earth
+d) Earth - both hands form fists with the left stacked on top of the right.
 
-e) Positive
+e) Positive - 1st and 4th fingers of both hands are bent, 2nd and 3rd fingers are straightened. Fingers and thumbs are placed together to create a pointed roof shape.
 
-f) Negative
+f) Negative - 1st and 4th fingers of both are straightened, 2nd and 3rd fingers are bent. Fingers and thumbs are placed together to create a pointed roof shape.
 
-g) Sonic
+g) Sonic - both hands are placed, cupped, at the mouth as if to shout.
 
-h) Force
+h) Force - right hand is placed into a fist and held directly against the open palm of the left.
 
-i) Mental
+i) Mental - 1st and 2nd fingers are straightened with thumbs extended to create a "gun" shape and placed on either temple.
 
-j) Physical
+j) Physical - hands are held downward, palms facing toward the caster, with thumbs barely touching.
 
 4) Focus Seal
 
-a) Burst Form
+a) Burst Form - left hands grips the right just below the wrist while the right is curved to create an "O" shape.
 
-b) Ray Form
+b) Ray Form - 1st and 2nd fingers are straightened while thumbs, 3rd and 4th fingers are bent. Left hand is placed below right with the 3rd, 4th and thumb of the right gripping the 1st and 2nd fingers of the left.
 
-c) Wall Form
+c) Wall Form - hands are straightened palms facing inward. Fingers just touch and the hands are held horizontally in front of the chest.
 
-d) Touch Form
+d) Touch Form - right hand is raised with palm open and facing upward, left hand grasps the right just below the wrist.
 
-e) Cone Form
+e) Cone Form - hands are held fanned and crossed pointing outward from the chest, arms fully extended.
 
-f) Line Form
+f) Line Form - right hand is extended upward with left placed open palmed against the lower arm, and both are brought downward in a chopping motion.
 
-g) Direct Form
+g) Direct Form - hands are placed side-by-side palms outward, arms fully extended.
 
-h) Indirect Form
+h) Indirect Form - hands are wrapped about the shoulders, palms outward.
