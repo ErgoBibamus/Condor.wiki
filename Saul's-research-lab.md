@@ -36,6 +36,10 @@ The back curve of the room is full or work desks with various magical reagents a
 
 The right curve of the room contains a reading area with several full book cases and a work desk on which are cluttered notes and a single, dog-eared journal.
 
+The bookcases are full of tombs and academic studies discussing advanced Conjuration and planar research.
+
+The journal, written in Draconic, contains the personal notes of Saul. Early entries are from 7 years ago and discuss the political landscape in Tarrant that Saul worries may lead to increased border disputes with Lovaria and Geth. Later entries are from 4 years ago (2 years before Saul's Kindness) where Saul is clearly upset about the guilds joining in the Condor civil wars and the escalating violence. His notes suggest he is researching a method of bringing a peaceful end to the conflict, though is growing increasingly frustrated with the limitations of his current laboratory. The last entry, written in some haste, suggests Saul has broken completely, and forcibly, with the Guild of Arcane Scholars and must abandon his laboratory to continue his research as he has been branded a traitor by the Tarrantian military. The current laboratory, though well guarded, is no longer safe. 
+
 The left curve is dominated by a large humanoid statue which appears to have three faces.
 
 D20 Spellcraft or Knowledge (Arcana) check reveals this is in fact a guardian golem, a magical construct keyed to activate and perform some duty after a certain action is performed. This particular construct seems unique, in that it appears to have an unstable shell capable of altering its shape and density between various toughnesses and thicknesses, presumably in response to different forms of attack.
