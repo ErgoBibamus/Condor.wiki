@@ -21,6 +21,10 @@ Detect Magic reveals the existence of a Strong effect localized to the black lin
 
 DC 15 Knowledge (Arcana) with Detect Magic shows Abjuration. DC 20 shows Magic Circle against Chaos centered on the metal spike in the courtyard.
 
+## Treasure
+
+Total value must be around $10,000.
+
 ## Rooms
 
 * [[Stable]]
