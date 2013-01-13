@@ -14,3 +14,10 @@ Most of the buildings appear deserted, but a tribe of gnolls has taken up reside
 A Schir leads them, and has made the Great Hall of Khassar his lair. A pair of ogres have been chained to the gates and serve as a make-shift opening mechanism.
 
 Inside of the Stable are various cages inhabited by what appear to be enslaved humans. Whenever a raiding party returns with goods and food, they invariably return with prisoners who are thrown into the Stables. The "captured humans" are in reality Vermleks in service to the Schir who rules the gnolls.
+
+## Rooms
+
+[Stable]
+[Workshop]
+[Barracks]
+[Great Hall]
