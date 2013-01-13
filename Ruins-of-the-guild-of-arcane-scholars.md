@@ -17,7 +17,7 @@ Inside of the Stable are various cages inhabited by what appear to be enslaved h
 
 ## Rooms
 
-[Stable]
-[Workshop]
-[Barracks]
-[Great Hall]
+* [[Stable]]
+* [[Workshop]]
+* [[Barracks]]
+* [[Great Hall]]
