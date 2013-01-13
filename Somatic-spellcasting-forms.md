@@ -1,3 +1,5 @@
+Arcane spells are drawn from a complex study of magical forces and meticulous memorization of intricate formulae. A full arcane spell is a long series of incantations and forms halted at the point of casting and keyed to a final trigger. That trigger comprises both verbal and somatic components. These somatic components are organized along Four Seals, the permutations of which describe virtually every possible arcane trigger.
+
 The Four Seals
 
 1) Trinity Seal
@@ -65,3 +67,5 @@ f) Line Form - right hand is extended upward with left placed open palmed agains
 g) Direct Form - hands are placed side-by-side palms outward, arms fully extended.
 
 h) Indirect Form - hands are wrapped about the shoulders, palms outward.
+
+i) Personal Form - fingers are extended and bent as if to begin to form fists. The outsides of the fingers of each hand are placed together and fingers point inward toward the body.
