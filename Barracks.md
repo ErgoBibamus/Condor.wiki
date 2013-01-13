@@ -4,7 +4,7 @@ The desks are set up in rows leading to an office. Everything is crafted from si
 
 DC 15: Perception to note a thick file on the Rogue Wizard Saul, detailing known associates and holdings, information about sightings of the wizard and battlefield reports.
 
-DC 18: Perception reveals cabinet of information on Tarrantian Weapons caches. Most are listed as suspended or recovered, but one is listed as "Active Top Secret." Sidequest: Drem's Maw
+DC 18: Perception reveals cabinet of information on Tarrantian Weapons caches. Most are listed as suspended or recovered, but one is listed as "Active Top Secret." Sidequest: Drem's Maw.
 
 The bunks have obviously been used as a mass graveyard as hundreds of corpses have been thrown into a massive pile toward the back of the room. Close inspection reveals most have rotted to skeleton and rags, though the corpses nearer the front of the pile are fresher, and a disproportionate number are women.
 
