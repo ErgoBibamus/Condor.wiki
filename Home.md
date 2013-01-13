@@ -8,6 +8,10 @@ Welcome to the Condor wiki!
 
 * [[Tarrant]]
 
+* [[Saul's Research Lab]]
+
+* [[Ruins of the Guild of Arcane Scholars]]
+
 # NPC Characters
 
 * [[Raymond Rodriquez]]
