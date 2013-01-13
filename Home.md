@@ -12,6 +12,8 @@ Welcome to the Condor wiki!
 
 * [[Ruins of the Guild of Arcane Scholars]]
 
+* [[Sidequest: Drem's Maw]]
+
 # NPC Characters
 
 * [[Raymond Rodriquez]]
