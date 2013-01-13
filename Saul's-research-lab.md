@@ -27,3 +27,15 @@ This is not a door for opening; this is a door for staying shut.
 ### Bottom under stairs wooden door - Basement
 ### Bottom right wooden door - Hall of Mirrors
 ### Bottom left wooden door - Chapel
+
+## The laboratory
+
+Final placement of the fourth keystone in the metal door leads to a rumble as the doors swing inward to reveal a large circular room (30 ft. radius). The door leads to a rounded observation deck, with curved stairs leading along either wall downward. 
+
+The back curve of the room is full or work desks with various magical reagents and half-completed items.
+
+The right curve of the room contains a reading area with several full book cases and a work desk on which are cluttered notes and a single, dog-eared journal.
+
+The left curve is dominated by a large humanoid statue which appears to have three faces.
+
+The center of the chamber is dominated by a complex ritual circle on a slightly raised platform.
