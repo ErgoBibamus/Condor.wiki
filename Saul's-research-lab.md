@@ -1,0 +1,18 @@
+## The hidden cave
+
+A cave in the rockface of the Tarrantian mountains, this is miles and miles from the nearest trade route. An uneven opening leads to a surprisingly well-proportioned circular cave. There are cracks above in the rock that let in moon light well enough to make out the walls.
+
+A D15 perception check reveals a symbol embedded into the back of the cave.
+A D20 History/Nobility check reveals the symbol to be the personal rune of the Archmage Saul.
+
+Three instances of magic usage, or a night spent in the cave, will trigger the Rune to flash brightly and drop the floor of the cave into a slide downward into the rock.
+
+## The lobby
+
+The slide leads to a small circular room with an iron door in one side. Through the iron door is a well crafted lobby with to spiral staircases leading to the second floor balcony. There are six wooden doors leading from the room and one large metal door at the back of the lobby.
+
+### The metal door
+
+The metal door contain four unique plates with indentations for some kind of keystone to be inserted. The rest of the door is thick, intricately carved metal. 
+
+D20 Appraise Check: The metal is revealed to be adamantine - the cost of which is astronomical - and 
