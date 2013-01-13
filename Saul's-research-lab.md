@@ -15,4 +15,15 @@ The slide leads to a small circular room with an iron door in one side. Through 
 
 The metal door contain four unique plates with indentations for some kind of keystone to be inserted. The rest of the door is thick, intricately carved metal. 
 
-D20 Appraise Check: The metal is revealed to be adamantine - the cost of which is astronomical - and 
+D20 Appraise Check: The metal is revealed to be adamantine - the cost of which is astronomical - and incredibly difficult to bring down through mundane or magical means with a Hardness of 20 and a thickness of 12 inches (480 HP).
+
+Detect magic reveals a strong Abjuration energy pulsing from the door, equivalent to a 9th level spell.
+
+This is not a door for opening; this is a door for staying shut.
+
+### Top right wooden door - Study
+### Top left wooden door - Attic
+### Top center wooden door - Balcony and Gardens
+### Bottom under stairs wooden door - Basement
+### Bottom right wooden door - Hall of Mirrors
+### Bottom left wooden door - Chapel
