@@ -15,7 +15,11 @@ A Schir leads them, and has made the Great Hall of Khassar his lair. A pair of o
 
 Inside of the Stable are various cages inhabited by what appear to be enslaved humans. Whenever a raiding party returns with goods and food, they invariably return with prisoners who are thrown into the Stables. The "captured humans" are in reality Vermleks in service to the Schir who rules the gnolls.
 
-The entire compound is affected by a massive
+At the center of the compound is a massive metal spike driven deep into the cobblestones, cracking them for several feet in either direction. The spike is 5 ft. tall, and appears to be covered in arcane sigils that have been blackened, as if burned. The entire compound is affected by an inward bound 300ft. radius Magic Circle against Chaos bound to a diagram that appears to have melted through any obstacles on its way to laying out a massive circle of black lines. 
+
+Detect Magic reveals the existence of a Strong effect localized to the black lines surrounding the compound.
+
+DC 15 Knowledge (Arcana) with Detect Magic shows Abjuration. DC 20 shows Magic Circle against Chaos centered on the metal spike in the courtyard.
 
 ## Rooms
 
