@@ -23,7 +23,17 @@ DC 15 Knowledge (Arcana) with Detect Magic shows Abjuration. DC 20 shows Magic C
 
 ## Treasure
 
-Total value must be around $10,000.
+Total value must be around $12,000 if 4, $16,000 if 5.
+
+Short Sword + 1, Bane (Outside, evil), 8,000 gp
+Wand of Scorching Ray (10 charges), 900 gp
+Heavy Steel Shield +1, 1150 gp
+Elixir of Fire Breath, 1000 gp
+Greatsword +1, 2,250 gp
+750 gold pieces
+Ruby worth 500 gp
+Pack of diamond dust worth 1000 gp
+
 
 ## Rooms
 
