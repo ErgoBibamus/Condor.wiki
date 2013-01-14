@@ -25,15 +25,16 @@ DC 15 Knowledge (Arcana) with Detect Magic shows Abjuration. DC 20 shows Magic C
 
 Total value must be around $12,000 if 4, $16,000 if 5.
 
-Short Sword + 1, Bane (Outside, evil), 8,000 gp
-Wand of Scorching Ray (10 charges), 900 gp
-Heavy Steel Shield +1, 1150 gp
-Elixir of Fire Breath, 1000 gp
-Greatsword +1, 2,250 gp
-750 gold pieces
-Ruby worth 500 gp
-Pack of diamond dust worth 1000 gp
-
+* Short Sword + 1, Bane (Outside, evil), 8,000 gp - Combination Locker, Workshop
+* Wand of Scorching Ray (10 charges), 900 gp - Workshop
+* Heavy Steel Shield +1, 1150 gp - Gnoll Leader equipped
+* Elixir of Fire Breath, 1000 gp - Workshop
+* Greatsword +1, 2,250 gp - Gnoll Leader equipped
+* 750 gold pieces - Gnoll Leader Treasure
+* Ruby worth 500 gp - Gnoll Leader Treasure
+* Pack of diamond dust worth 1000 gp - Foreman's room
+* 4-pack of Cure Moderate Wounds Potions - Barracks
+* Experimental Spellbook - Lecture Room
 
 ## Rooms
 
