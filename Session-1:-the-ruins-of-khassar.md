@@ -23,3 +23,5 @@ Shibboleth springs to his feet and, in an impressive feat of alacrity, somersaul
 Having secured a hostage, the rest of the team move to attack. Felter shifts and where a gnome once stood now stands a scaled reptillian beast, perfect counter-part to the strange lizard that serves as the druid's animal companion. The two lope off into the brush, weaving among trees in elaborate pincer attacks.
 
 Kyother rushes forward, sword drawn, Ser Markus cries to Iomedae for valor, and in a frenzy the remaining creatures drop.
+
+Interrogation of their captive reveals the creatures are Gnolls, and have moved into the Ruins under the orders of some greater, darker evil. Despite certain death, the Gnoll leader will not break confidence and speak of his master, though he does confirm the captives are being held beyond the wall.
