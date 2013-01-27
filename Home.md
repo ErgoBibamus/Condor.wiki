@@ -4,6 +4,8 @@ Welcome to the Condor wiki!
 
 * [[Somatic Spellcasting Forms]]
 
+* [[Session Notes]]
+
 # Locations
 
 * [[Tarrant]]
