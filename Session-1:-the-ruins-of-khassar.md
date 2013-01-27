@@ -10,3 +10,16 @@ Dawn slowly begins to break against the lonely rocks and ridges as the party col
 
 Suddenly Felter lets out a shout; in the distance a small party of hunched figures is half carrying, half dragging several bound captives. They are several miles down to the valley and heading toward the gates of Khassar. Ser Markus bristles at the situation, but all agree that they must first seek cover and rest - they can march to Khassar and investigate under the cover of dusk this evening.
 
+Although the party manages to secure camp, they are interrupted just after noon by a raiding party of the same creatures who have apparently taken residence in Khassar. A brief scuffle ensues.
+
+Plasty the dinosaur is on watch and wakes the party with an almighty screech. Five enemies are moving through the brush toward them!
+
+Thinking quickly, Kyother reaches out his hands and sends a shifting pattern of dancing lights gliding into the forest away from camp, while the others shake-off their sleep and make ready.
+
+The ploy works and four of the creatures investigate as one continues moving cautiously forward into the clearing. He sees the party and yells for help, but too late. Thundaar gains his feet and begins weaving an delicate pattern of hand signs, breathing, "Encantus Dormia..." as his enchantment takes hold near the dancing lights. A yelp signals at least three of the creatures have fallen asleep in mid-stride.
+
+Shibboleth springs to his feet and, in an impressive feat of alacrity, somersaults under the raid leaders' guard to lock him into a full grapple. Several seconds of struggling follow before the monk backs away from a hand-cuffed and immobilized enemy.
+
+Having secured a hostage, the rest of the team move to attack. Felter shifts and where a gnome once stood now stands a scaled reptillian beast, perfect counter-part to the strange lizard that serves as the druid's animal companion. The two lope off into the brush, weaving among trees in elaborate pincer attacks.
+
+Kyother rushes forward, sword drawn, Ser Markus cries to Iomedae for valor, and in a frenzy the remaining creatures drop.
