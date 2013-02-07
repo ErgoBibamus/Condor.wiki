@@ -25,3 +25,17 @@ Having secured a hostage, the rest of the team move to attack. Felter shifts and
 Kyother rushes forward, sword drawn, Ser Markus cries to Iomedae for valor, and in a frenzy the remaining creatures drop.
 
 Interrogation of their captive reveals the creatures are Gnolls, and have moved into the Ruins under the orders of some greater, darker evil. Despite certain death, the Gnoll leader will not break confidence and speak of his master, though he does confirm the captives are being held beyond the wall.
+
+The party sneaks into the Ruins under the cover of darkness. The Druid manages to deftly carry some poisoned water to the gnoll wall guards, and strikes down two of their number with a messy case of stomach unrest.
+
+The Monk, Druid, and Wizard stealth themselves over the outer wall and explore the interior buildings as the Paladin, Raptor and Bard create a noisy distraction that grows into a skrimish. The gnolls realize they are out-powered too late, and retreat into the wall with heavy losses. 
+
+The party follows and battle royale is joined. 
+
+The gnoll leader, a large goat-headed demon, charges into the field and engages the Paladin in a death duel. Meanwhile the Monk and Wizard fight gnolls while the Druid and Bard engage two massive Ogres.
+
+The battle looks all but won as the Paladin stikes down his demonic opponent in a blinding flash of white light. 
+
+Suddenly a gnoll moves to the captives in the stable, releasing several cages captives. They immediately strike down the gnoll and charge the Wizard and Druid. In a moment of horror, the Wizard realizes the "captives" are actually a body-snatching demon known as a Vermlek. 
+
+Broken and bloody, the party beats a hasty retreat into the night, protected by a strange arcane line outside of the ruin walls and the Druid's carefully crafted Shape Wood spell + Web spell to seal up the entrance.
