@@ -24,6 +24,8 @@ Welcome to the Condor wiki!
 
 * [[Aximili Kraz]]
 
+* [[Cassandra]]
+
 # Guilds
 
 * [[Raven's Guild]]
