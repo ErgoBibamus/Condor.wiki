@@ -18,7 +18,7 @@ Bloodline: Fey
 +2 to DC for Compulsion spells (Sleep, Hideous Laughter, Touch of Idiocy, Deep Slumber, Suggestion, Hold Person)
 
 Spells:
-* 0 (N/A): Acid Splash, Detect Magic, Read Magic, Daze, Mage Hand, Message, Prestidigitation
+* 0 (N/A): Acid Splash, Detect Magic, Read Magic, Daze (DC:17), Mage Hand, Message, Prestidigitation
 * 1 (7): Entangle, Charm Person, Comprehend Languages, Disguise Self, Shocking Grasp 
 * 2 (6): Hideous Laughter (DC: 19), Touch of Idiocy (DC:19), Invisibility
 * 3 (4): Suggestion (DC: 20)
