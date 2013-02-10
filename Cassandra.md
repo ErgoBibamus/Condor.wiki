@@ -32,3 +32,5 @@ Three years ago, a massive explosion rocked one sector of Shadow, resulting in a
 The other was much smaller, similar to the Cabal native plane, and lay open to the Shadow. Seizing the opportunity to add another Material Plane to the Shadow, the Cabal began moving on Condor. Slowly at first, appointing Balon Nuun as Harbinger and tasking him with scouting the realm and preparing an invasion plan.
 
 Cassandra was sent, along with seven other agents of House Balon, to assess Condor. Others have been sent to weaken the various nations, some have been sent to recover the artifacts of the recent Guild War. Cassandra has been sent to track down any and all information about the Archmage Saul and discover how he was able to pierce the veil between Material Planes, when even the Cabal itself could not.
+
+Cassandra is sly, deceitful, and a consumate survivor. She is not evil, however, and only furthers Balon Nuun's cause because she is bound by an intricate series of Geas spells cast by Nuun himself. The multiple spells sharply constrict her actions, leaving little room for her own will, and all carry a death sentence should they be broken.
