@@ -2,6 +2,8 @@
 
 ## [[Session 1: The Ruins of Khassar]]
 
+## [[Session 2: The Ruins of Khassar, continued]]
+
 ## Players
 
 * Thundaar Trademark Pending - Rogue 1 / Wizard 3, Universalist school
