@@ -20,7 +20,7 @@ Welcome to the Condor wiki!
 
 * [[Sidequest: Lamberton]]
 
-* [[Sidequest: Rogue Wizard Saul]]
+* [[Sidequest: Wiggin's Pass]]
 
 # NPC Characters
 
