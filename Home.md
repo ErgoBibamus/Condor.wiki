@@ -16,6 +16,12 @@ Welcome to the Condor wiki!
 
 * [[Sidequest: Drem's Maw]]
 
+* [[Sidequest: Rogue Wizard Morghulis]]
+
+* [[Sidequest: Lamberton]]
+
+* [[Sidequest: Rogue Wizard Saul]]
+
 # NPC Characters
 
 * [[Raymond Rodriquez]]
