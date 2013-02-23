@@ -36,6 +36,12 @@ Welcome to the Condor wiki!
 
 * [[Abythriax]]
 
+* [[Saarvith]]
+
+* [[Vermatrix]]
+
+* [[Regiarix]]
+
 # Guilds
 
 * [[Raven's Guild]]
