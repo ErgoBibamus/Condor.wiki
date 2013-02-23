@@ -32,6 +32,10 @@ Welcome to the Condor wiki!
 
 * [[Cassandra]]
 
+* [[Gryndaz]]
+
+* [[Abythriax]]
+
 # Guilds
 
 * [[Raven's Guild]]
