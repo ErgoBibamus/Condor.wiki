@@ -1,4 +1,4 @@
-[[Incident Report #327-Z]]
+[[Incident Report #327]]
 
 [[Village of Ten Alders]]
 
