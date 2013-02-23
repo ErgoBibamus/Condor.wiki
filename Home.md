@@ -30,7 +30,7 @@ Welcome to the Condor wiki!
 
 * [[Aximili Kraz]]
 
-* [[Cassandra]]
+* [[Tenebras Cult]]
 
 * [[Gryndaz]]
 
