@@ -2,3 +2,13 @@
 
 * [[Cassandra]]
 
+* [[Koth]]
+
+* [[Sasori]]
+
+* [[Nagato]]
+
+* [[Kakuzu]]
+
+* [[Deidara]]
+
