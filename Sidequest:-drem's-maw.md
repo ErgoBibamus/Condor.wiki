@@ -4,6 +4,8 @@
 
 [[Village of Ten Alders]]
 
+[[Yeti Village]]
+
 [[Upper Ridge]]
 
 [[Drem's Maw]]
