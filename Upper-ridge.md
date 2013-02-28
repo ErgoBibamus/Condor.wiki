@@ -10,4 +10,4 @@ If the party moves to search through the loot, they are attacked.
 
 Monsters:
 
-Yetti
+[Yeti](http://www.d20pfsrd.com/bestiary/monster-listings/monstrous-humanoids/yeti) x 6
