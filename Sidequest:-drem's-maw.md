@@ -15,3 +15,5 @@ During his wanderings, Saul sought out Drem's Maw for the strong Conjurative ley
 Saul overcame the Alliance troops and attuned their Artefact to his own purposes, transforming it into an Arcane Relay. He made a temporary control laboratory on the site from which he could monitor the Relay and teleport between sites. 
 
 Unfortunately for the remaining Alliance troops, the Tarrantians, Sentinels, and anyone within several dozen miles of the peaks, the atunement process had the side effect of magnifying the Artefact's Conjurative matrix unpredictably. 
+
+Lizards, Basilisk, Green Dragons.
