@@ -1,4 +1,4 @@
-Several dozen wooden houses cluster in a loose cross-pattern. The roads are worn dirt, grooves from farming wagons show this is an agricultural community. A single inn sits as the intersection of this lonely mountain hamlet. 
+Several dozen wooden houses cluster in a loose cross-pattern. The roads are worn dirt packed with snow, grooves from mining wagons show this is a mining community reliant upon a meager trade with lowland villages for supplies. A single inn sits as the intersection of this lonely mountain hamlet. 
 
 # The Creaking Branch
 
