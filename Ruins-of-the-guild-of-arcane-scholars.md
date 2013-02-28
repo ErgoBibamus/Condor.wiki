@@ -35,6 +35,7 @@ Total value must be around $12,000 if 4, $16,000 if 5.
 * Pack of diamond dust worth 1000 gp - Foreman's room
 * 4-pack of Cure Moderate Wounds Potions - Barracks
 * Experimental Spellbook - Lecture Room
+* Gloves of Endure Elements - 1,000gp
 
 ## Rooms
 
