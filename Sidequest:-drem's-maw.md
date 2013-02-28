@@ -16,4 +16,4 @@ Saul overcame the Alliance troops and attuned their Artefact to his own purposes
 
 Unfortunately for the remaining Alliance troops, the Tarrantians, Sentinels, and anyone within several dozen miles of the peaks, the atunement process had the side effect of magnifying the Artefact's Conjurative matrix unpredictably. 
 
-Lizards, Basilisk, Green Dragons.
+Ice Golems, White Dragons.
