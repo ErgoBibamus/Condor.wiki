@@ -5,18 +5,18 @@ XP 3,200
 CE Medium dragon (cold)
 Init +6; Senses dragon senses, snow vision; Perception +15
 
- DEFENSE
-AC 23, touch 12, flat-footed 21 (+2 Dex, +11 natural)
-hp 94 (9d12+36)
-Fort +10, Ref +8, Will +7
-Immune cold, paralysis, sleep
-Weaknesses Vulnerability to fire
+DEFENSE
+* AC 23, touch 12, flat-footed 21 (+2 Dex, +11 natural)
+* hp 94 (9d12+36)
+* Fort +10, Ref +8, Will +7
+* Immune cold, paralysis, sleep
+* Weaknesses Vulnerability to fire
 
- OFFENSE
-Speed 60 ft., burrow 30 ft., fly 150 ft. (average), swim 60 ft.
-Melee bite +15 (1d8+7), 2 claws +14 (1d6+5), 2 wings +9 (1d4+2)
-Special Attacks breath weapon (30-ft. cone, DC 18, 8d4 cold)
-Spell-Like Abilities (CL 9th; concentration +9)
+OFFENSE
+* Speed 60 ft., burrow 30 ft., fly 150 ft. (average), swim 60 ft.
+* Melee bite +15 (1d8+7), 2 claws +14 (1d6+5), 2 wings +9 (1d4+2)
+* Special Attacks breath weapon (30-ft. cone, DC 18, 8d4 cold)
+* Spell-Like Abilities (CL 9th; concentration +9)
 
 At will—fog cloud
  STATISTICS
