@@ -1,4 +1,4 @@
-his dragon's scales are a frosty white. Its head is crowned with slender horns, with a thin membrane stretched between them.
+This dragon's scales are a frosty white. Its head is crowned with slender horns, with a thin membrane stretched between them.
 
 Juvenile White Dragon	CR 7
 XP 3,200
