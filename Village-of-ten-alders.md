@@ -2,7 +2,7 @@ Several dozen wooden houses cluster in a loose cross-pattern. The roads are worn
 
 # The Creaking Branch
 
-Inn-Keeper Fenghis - this grim-faced ex-soldier is a veteran of the war who is full of tall-tales in his cups. His inn is very simple. He's married to a serving-gril turned bar matron. He knows generally where the Alliance was stationed and could lead the party near the Alliance base, but that will trigger an encounter with the fallout from the secret Arcane Scholar weapon and the dead Sentinels, all of whom have been transformed into Wraiths.
+Inn-Keeper Fenghis - this grim-faced ex-soldier is a veteran of the war who is full of tall-tales in his cups. His inn is very simple. He's married to a serving-gril turned bar matron. He knows generally where the Alliance was stationed and could lead the party near the Alliance base, but that will trigger an encounter with the dead Sentinels, all of whom have been transformed into Ice Golems.
 
 Matron Sissy - rotund and sharp-tongued, she rules the bar area and spends most of her time beating off the locals from hitting on her daughter. 
 
