@@ -1,6 +1,6 @@
 “Finally – a breakthrough! This strange plane does not work the same way as others. Conjuration magic alone is insufficient to manipulate it. For some reason – multiple schools of magic need to be combined for any calling spell to begin working. Even then, though, the energy of the spell is drained so quickly, as if pouring a cup of water into a vast dessert. I managed to craft a sustainable Gate spell when linking together magical items of each of the 8 natures. The Gate held for several minutes, before collapsing. The items themselves were utterly disenchanted by the process. In fact, they now appear to be resistant to magical energy of any kind. I will have to be careful attempting any kind of exploration.”
 
-	- Abraham Saul, Julias 12, 1948 A.C.E.
+- Abraham Saul, Julias 12, 1948 A.C.E.
 
 “The place is dark, gray, utterly lifeless. There are creatures there that respond neither to Positive Energy nor Negative Energy – I would have thought it impossible. Light is the only thing that frightens them. There are fields and mountains that resemble Condor, but seem to be… twisted from how we know them. In places, there are even reflections of our Material Plane. I have visited Tarrant and walked among ghostly streets lined with shadowy reflections of people and animals that do not respond to any magic.
 
