@@ -5,9 +5,6 @@ Monster Boss:
 Treasure:
 
 Crystal Heart Artefact
-Crystal Heart
-Encounter Difficulty[Challenging], Average Party Level[5]CAPL[6], Game Pace[Medium], 
-Treasure Quantity[Standard], Magic Level[Standard], Residual Value[50%], Jewels VS Coins[76%/24%]
 
 * Elixir of love : 150gp
 * Masterwork Buckler : 165gp
@@ -30,9 +27,5 @@ Treasure(1000gp)
 + Gems & Jewels(760gp) 
 + Coins(240gp) 
 = 2000gp
-
-
-
-
 
 DC: 25 Perception Hidden
