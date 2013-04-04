@@ -28,4 +28,10 @@ Treasure(1000gp)
 + Coins(240gp) 
 = 2000gp
 
-DC: 25 Perception Hidden
+DC: 25 Perception Hidden Cavern
+* Cracked ritual circle
+* Saul's Journal #2
+* Staff of Transport, cracked
+** Expeditious Retreat 5 charges
+** Phantom Steed 4 charges
+** Dimension Door 3 charges
