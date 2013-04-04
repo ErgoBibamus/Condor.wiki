@@ -6,6 +6,8 @@ Welcome to the Condor wiki!
 
 * [[Session Notes]]
 
+* [[Saul's Journal]]
+
 # Locations
 
 * [[Tarrant]]
