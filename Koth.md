@@ -21,10 +21,10 @@ Skills: Fly +11, Intimidate +6, Perception +7, Spellcraft +16, Stealth +8, Swim 
 Languages: Draconic, Abyssal, Common, Orcish
 
 Spells
-5 - Magic Missile, Grease, Mage Armor, Shield, Expeditious Retreat
-4 - Flaming Sphere, Summon Swarm, Touch of Idiocy, Shatter 
-4 - Dispel Magic, Fireball, Fireball, Fly
-3 - Ice Storm, Dimension Door, G. Invisibility
+* 5 - Magic Missile, Grease, Mage Armor, Shield, Expeditious Retreat
+* 4 - Flaming Sphere, Summon Swarm, Touch of Idiocy, Shatter 
+* 4 - Dispel Magic, Fireball, Fireball, Fly
+* 3 - Ice Storm, Dimension Door, G. Invisibility
 
 Feats
 * Intense Spells (add +4 to damage for evocation spells)
