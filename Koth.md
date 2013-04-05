@@ -27,7 +27,7 @@ Equipment - 33,000 gp
 
 * Ring of Counterspells - 4,000gp
 * Ring of Energy Resistance (Fire) - 12,000gp
-* Tenebras Cloak - 15,000gp [Can replicate effects of wondrous items 10K gp limit]
+* Tenebras Cloak - 15,000gp [Can replicate effects of wondrous items 10K gp limit; Currently Cloak of Manta Ray]
 * Tenebras Pendant - 2,000gp; Cursed Item [Scry spells automatically succeed against wearer]
 
 
