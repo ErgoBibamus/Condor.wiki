@@ -3,16 +3,15 @@ He is encountered at the Pirate Fortress under Wiggin's Pass. He appears as a cl
 Wizard 8 - Evocation Specialist
 
 DEFENSE
-* AC **, touch **, flat-footed **
-* hp **
+* AC 20, touch 12, flat-footed 18
+* hp 36
 * Fort +4, Ref +4, Will +7
 * Fire Resist 10 points
 
 OFFENSE
-* Speed 60 ft., burrow 30 ft., fly 150 ft. (average), swim 60 ft.
-* Melee bite +15 (1d8+7), 2 claws +14 (1d6+5), 2 wings +9 (1d4+2)
-* Special Attacks breath weapon (30-ft. cone, DC 18, 8d4 cold)
-* Spell-Like Abilities (CL 9th; concentration +9)
+* Speed 30 ft., fly 30 ft. (perfect), swim 30 ft.
+* DC: +4
+* Evocation DC: +6
 
 Stats
 Str 10, Dex 14, Con 14, Int 18, Wis 12, Cha 10
