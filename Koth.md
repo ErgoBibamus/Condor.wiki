@@ -5,8 +5,8 @@ Wizard 8 - Evocation Specialist
 DEFENSE
 * AC **, touch **, flat-footed **
 * hp **
-* Fort +, Ref +, Will +
-* I
+* Fort +4, Ref +4, Will +7
+* Fire Resist 10 points
 
 OFFENSE
 * Speed 60 ft., burrow 30 ft., fly 150 ft. (average), swim 60 ft.
@@ -15,15 +15,16 @@ OFFENSE
 * Spell-Like Abilities (CL 9th; concentration +9)
 
 Stats
-Str 21, Dex 14, Con 19, Int 10, Wis 13, Cha 10
-Base Atk +9; CMB +14; CMD 26 (30 vs. trip)
-Feats Alertness, Flyby Attack, Improved Initiative, Power Attack, Weapon Focus (bite)
-Skills Fly +14, Intimidate +12, Perception +15, Spellcraft +12, Stealth +14, Swim +25; Racial Modifiers +8 Swim
-Languages Draconic
-SQ icewalking, ice shape
+Str 10, Dex 14, Con 14, Int 18, Wis 12, Cha 10
+Base Atk +4; CMB +4; CMD: 16
+Skills: Fly +11, Intimidate +6, Perception +7, Spellcraft +16, Stealth +8, Swim +6, Knowledge Planes +16, Knowledge Arcana +16
+Languages: Draconic, Abyssal, Common, Orcish
 
 Spells
-
+5 - Magic Missile, Grease, Mage Armor, Shield, Expeditious Retreat
+4 - Flaming Sphere, Summon Swarm, Touch of Idiocy, Shatter 
+4 - Dispel Magic, Fireball, Fireball, Fly
+3 - Ice Storm, Dimension Door, G. Invisibility
 
 Feats
 * Intense Spells (add +4 to damage for evocation spells)
