@@ -14,8 +14,7 @@ OFFENSE
 * Special Attacks breath weapon (30-ft. cone, DC 18, 8d4 cold)
 * Spell-Like Abilities (CL 9th; concentration +9)
 
-At will—fog cloud
- STATISTICS
+Stats
 Str 21, Dex 14, Con 19, Int 10, Wis 13, Cha 10
 Base Atk +9; CMB +14; CMD 26 (30 vs. trip)
 Feats Alertness, Flyby Attack, Improved Initiative, Power Attack, Weapon Focus (bite)
@@ -23,8 +22,19 @@ Skills Fly +14, Intimidate +12, Perception +15, Spellcraft +12, Stealth +14, Swi
 Languages Draconic
 SQ icewalking, ice shape
 
-Equipment - 33,000 gp
+Spells
 
+
+Feats
+* Intense Spells (add +4 to damage for evocation spells)
+* Elemental Wall (create Wall of Fire for 8 rounds/day, any element)
+* Improved Counterspell
+* Empower Spell 
+* Spell Focus (Evocation)
+* G. Spell Focus (Evocation)
+* Skill Focus (Spellcraft)
+
+Equipment - 33,000 gp
 * Ring of Counterspells - 4,000gp
 * Ring of Energy Resistance (Fire) - 12,000gp
 * Tenebras Cloak - 15,000gp [Can replicate effects of wondrous items 10K gp limit; Currently Cloak of Manta Ray]
