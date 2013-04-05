@@ -2,5 +2,34 @@ He is encountered at the Pirate Fortress under Wiggin's Pass. He appears as a cl
 
 Wizard 8 - Evocation Specialist
 
+DEFENSE
+* AC **, touch **, flat-footed **
+* hp **
+* Fort +, Ref +, Will +
+* I
+
+OFFENSE
+* Speed 60 ft., burrow 30 ft., fly 150 ft. (average), swim 60 ft.
+* Melee bite +15 (1d8+7), 2 claws +14 (1d6+5), 2 wings +9 (1d4+2)
+* Special Attacks breath weapon (30-ft. cone, DC 18, 8d4 cold)
+* Spell-Like Abilities (CL 9th; concentration +9)
+
+At will—fog cloud
+ STATISTICS
+Str 21, Dex 14, Con 19, Int 10, Wis 13, Cha 10
+Base Atk +9; CMB +14; CMD 26 (30 vs. trip)
+Feats Alertness, Flyby Attack, Improved Initiative, Power Attack, Weapon Focus (bite)
+Skills Fly +14, Intimidate +12, Perception +15, Spellcraft +12, Stealth +14, Swim +25; Racial Modifiers +8 Swim
+Languages Draconic
+SQ icewalking, ice shape
+
+Equipment - 33,000 gp
+
+* Ring of Counterspells - 4,000gp
+* Ring of Energy Resistance (Fire) - 12,000gp
+* Tenebras Cloak - 15,000gp [Can replicate effects of wondrous items 10K gp limit]
+* Tenebras Pendant - 2,000gp; Cursed Item [Scry spells automatically succeed against wearer]
+
+
 
 
