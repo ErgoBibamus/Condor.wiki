@@ -1,1 +1,3 @@
-Use stats for 5x Skinned Orcs per sloop. This band is led by Krobar Deadeye.
+[[Skinned Orcs]]
+
+[[Krobar Deadeye]]
