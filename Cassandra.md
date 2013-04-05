@@ -1,3 +1,5 @@
+Cassandra has penetrated the Raven's Guild and is currently acting as a double-agent for the Tenebras Cult.
+
 Chaotic Neutral
 
 Str: 12
