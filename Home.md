@@ -8,6 +8,8 @@ Welcome to the Condor wiki!
 
 * [[Saul's Journal]]
 
+* [[Artefacts]]
+
 # Locations
 
 * [[Tarrant]]
