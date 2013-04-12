@@ -1,9 +1,9 @@
 He is encountered at the Pirate Fortress under Wiggin's Pass. He appears as a cloaked humanoid figure wearing the distinctive Tenebras Cloaks. His is drawn about his shoulders and ripples and flares as if blown by an invisible wind. His head is bare, with a circlet bearing the Tenebras symbol. He has black eyes and medium, silvery hair.
 
-Wizard 8 - Evocation Specialist
+Wizard 6 - Evocation Specialist
 
 DEFENSE
-* AC 20, touch 12, flat-footed 18
+* AC 22, touch 12, flat-footed 18
 * hp 36
 * Fort +4, Ref +4, Will +7
 * Fire Resist 10 points
@@ -21,21 +21,18 @@ Languages: Draconic, Abyssal, Common, Orcish
 
 Spells
 * 5 - Magic Missile, Grease, Mage Armor (active), Shield (active), Expeditious Retreat
-* 4 - Flaming Sphere, Summon Swarm, Touch of Idiocy, Shatter 
-* 4 - Dispel Magic, Fireball, Fireball, Fly
-* 3 - Ice Storm, Dimension Door, G. Invisibility
+* 4 - Flaming Sphere, Invisibility, Touch of Idiocy, Shatter 
+* 4 - Magic Missile (Empowered), Fireball, Fireball, Fly
 
 Feats
 * Intense Spells (add +4 to damage for evocation spells)
-* Elemental Wall (create Wall of Fire for 8 rounds/day, any element)
-* Improved Counterspell
 * Empower Spell 
 * Spell Focus (Evocation)
 * G. Spell Focus (Evocation)
 * Skill Focus (Spellcraft)
 
 Equipment - 33,000 gp
-* Ring of Counterspells - 4,000gp
+* Ring of Natural Armor +2 - 4,000gp
 * Ring of Energy Resistance (Fire) - 12,000gp
 * Tenebras Cloak - 15,000gp [Can replicate effects of wondrous items 10K gp limit; Currently Cloak of Manta Ray]
 * Tenebras Pendant - 2,000gp; Cursed Item [Scry spells automatically succeed against wearer]
