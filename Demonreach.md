@@ -1,0 +1,3 @@
+The Demonreach is a powerful Transmutative artefact crafted during the vicious fighting along the River Ang. Originally of Tarrantian Design, it has again been modified, presumably by Saul, such that its power is corrupted somewhat. 
+
+The artefact is used to bond sentient beings with a synthetic demon skin that, when activated, clothes the being in a second skin providing damage reduction, elemental resistance, and spell resistance for a short time. Unfortunately, it know also slowly drains the sanity of the wearer with each use, leading long-time wearers to become little more that battle-mad lunatics.
