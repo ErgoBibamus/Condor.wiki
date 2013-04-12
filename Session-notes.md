@@ -12,16 +12,16 @@
 
 ## Players
 
-* Thundaar Trademark Pending - Rogue 1 / Wizard 3, Universalist school
+* Thundaar Trademark Pending - Rogue 1 / Wizard 5, Universalist school
 
-* Shibboleth the Talkative - Monk 4
+* Shibboleth the Talkative - Monk 6
 
-* Kyothe - Bard 4
+* Kyothe - Bard 6
 
-* Ser Markus - Paladin 4
+* Ser Markus - Paladin 6
 
-* Ser Barkus - Paladin 4
+* Ser Barkus - Paladin 6
 
-* Felter Bottoms - Druid 4
+* Felter Bottoms - Druid 6
 
-* Brick - Barbarian 4
+* Brick - Barbarian 6
