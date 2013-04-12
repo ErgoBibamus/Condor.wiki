@@ -25,3 +25,7 @@
 * Felter Bottoms - Druid 6
 
 * Brick - Barbarian 6
+
+## Death Count
+
+* Plasty the Dinosaur - level 5; fell protecting Felter from a Red Dragon
