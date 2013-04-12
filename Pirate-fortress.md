@@ -8,6 +8,8 @@ There is a makeshift throne at the back of the hall, and dozens of sleeping quar
 
 Behind the throne is a small chamber covered in runes and holding a stone depression in the floor.
 
+[[Demonreach]]
+
 # Enemies
 
 * Skinned Orcs x 9
