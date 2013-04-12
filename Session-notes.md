@@ -4,6 +4,12 @@
 
 ## [[Session 2: The Ruins of Khassar, continued]]
 
+## [[Session 3: Drem's Maw and The Crystal Heart]]
+
+## [[Session 4: Drem's Maw and The Crystal Heart, continued]]
+
+## [[Session 5: Wiggin's Pass and The Demon Pirates]]
+
 ## Players
 
 * Thundaar Trademark Pending - Rogue 1 / Wizard 3, Universalist school
