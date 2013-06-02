@@ -40,6 +40,8 @@ Welcome to the Condor wiki!
 
 * [[Regiarix]]
 
+* [[The Outer Gods and Great Old Ones]]
+
 # Guilds
 
 * [[Raven's Guild]]
