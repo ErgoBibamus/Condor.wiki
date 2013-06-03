@@ -4,11 +4,11 @@ Worshipped by Sasori and Deidara.
 
 [Yog-Sothoth](http://pathfinderwiki.com/wiki/Yog-Sothoth)
 
-Worshipped by Koth and Kakuzu.
+Worshipped by Koth and Cassandra.
 
 [Nyarlathotep](http://pathfinderwiki.com/wiki/Nyarlathotep)
 
-Worshipped by Cassandra and Nagato.
+Worshipped by Kakuzu and Nagato.
 
 [Shub-Niggurath](http://pathfinderwiki.com/wiki/Shub-Niggurath)
 
