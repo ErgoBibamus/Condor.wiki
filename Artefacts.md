@@ -24,7 +24,7 @@ Enchantment
 
 * Oracle
 
-Divination
+Divination - At the heart of the Nipponese capital, lies the Oracle. A shrine of 
 
 * Pillary of Tears
 
