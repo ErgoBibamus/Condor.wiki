@@ -2,6 +2,8 @@ Welcome to the Condor wiki!
 
 * [[Background to Condor]]
 
+* [[Timeline]]
+
 * [[Somatic Spellcasting Forms]]
 
 * [[Session Notes]]
