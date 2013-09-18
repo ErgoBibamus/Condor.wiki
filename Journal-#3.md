@@ -7,5 +7,5 @@ I write now from one of the material planes abutting Prime. I've spent the last 
 The Tenebras Cabal. That is their name and they serve something... utterly alien. A being of the Shadow, or the Shadow itself? They refuse to name it unless fully Dominated and even then their minds seem to be reduced to babbling before finally repeating one phrase over and again: Yog-Sothoth. Their warriors bear shadow capes and amulets with alien symbols I do not recognize, but it is clear they are attempting to invade Prime. Some of the planescapes I've passed now make sense to me. They were parts of the Shadow, but did not bear the strange duality I witnessed on Condor and Prime. I suspect they are the remnants of Material Planes that have been consumed by the Tenebras Cabal - somehow. 
 - September 28, 1961 A.C.E.
 
-They are attempting to enter Condor. I've doomed us all. This is what the archons failed to see.
+They are attempting to enter Condor. I've doomed us all. This is what the archons failed to see. They've somehow been able to enter Condor in small numbers - whatever stopped them at the boundary to Prime is much weaker here. It was the artefacts - they were able to trace the arcane relay I created. I fear they mean to invade Condor and we could not be weaker. 
 October 29, 1961 A.C.E.
