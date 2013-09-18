@@ -1,0 +1,5 @@
+Nestled at the foot of the Crags on the River Wallach, Lamberton is the last big trading city before reaching the armed cliffs under the Tarrantian Capital. It is awash with merchants and craftsmen from all over Condor, although in recent weeks most of the Lovari and Gheldish tradesmen have abandon the city.
+
+There is tension in the air, as Tarrant slowly prepares for a renewal of hostilities. Nipponese merchants and visiting royals are subdued and guarded, as their government remains silent about its likely allegiance in the coming conflict.
+
+It will take three hours from the time the party docks at Lamberton for Tarrantian Military to blockade their ship and attempt capture of the party. Three agents of the Raven's Guild, Aximili, Raymond, and Lance, are coordinating the efforts to abduct Ser Markus and his companions on charges of conspiracy with the Lovari Military and murder of an agent of the Raven's Guild.
