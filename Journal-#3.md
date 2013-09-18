@@ -1,10 +1,10 @@
 The array is functional, at long last. Hopefully it is not already too late. This conflict has consumed every guild in Condor, and killed hundreds of thousands. The Rain country is a hollow shell, desolate and destroyed. The armies have abandoned measured skirmishes and are waging an all out war centered on Rain. I've altered Artefacts all across Tarrant. I enter Prime tomorrow.
 - Decembrus 23, 1960 A.C.E.
 
-I write now from one of the material planes abutting Prime. I've spent the last two months running. 
+I write now from one of the material planes abutting Prime. I've spent the last two months running. When I pierced the veil surrounding Prime I found something terrible waiting on the boundary with Shadow. It was a mass of shadow creatures, insane cultists and what appeared to be dragon-like beings. They could not fully cross into Prime, but were constantly clawing and pulsing. In that place, my Gate was a beacon to them... and a source of power. Before I knew what happened, several creatures passed through the doorway I had made into Prime. I aborted the Gate and fled into Shadow, but I know I have unleashed at least some darkness into Prime. The rest began to chase me across the planes. Most of the beings were easily lost, but they can track me somehow. I am hunted. Dragons and cultists attack me at random. I must now expend half my spells on protections, which drain into nothingness unless I renew them frequently.  
 - Markus 07, 1961 A.C.E.
 
-The Tenebras Cabal.
+The Tenebras Cabal. That is their name and they serve something... utterly alien. A being of the Shadow, or the Shadow itself? They refuse to name it unless fully Dominated and even then their minds seem to be reduced to babbling before finally repeating one phrase over and again: Yog-Sothoth. Their warriors bear shadow capes and amulets with alien symbols I do not recognize, but it is clear they are attempting to invade Prime. Some of the planescapes I've passed now make sense to me. They were parts of the Shadow, but did not bear the strange duality I witnessed on Condor and Prime. I suspect they are the remnants of Material Planes that have been consumed by the Tenebras Cabal - somehow. 
 - September 28, 1961 A.C.E.
 
 They are attempting to enter Condor. I've doomed us all. This is what the archons failed to see.
